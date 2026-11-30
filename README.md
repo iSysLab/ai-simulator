@@ -98,6 +98,31 @@ KIISE 원고에서 시작해 RACS 2026 제출(7월), 심사 대응과 camera-rea
 
 → 계산 비용은 `paper/smj/measure_overhead.py`(`smj_overhead.json`, 시간을 재므로 실행마다 조금 달라집니다), 오차 상관은 `paper/smj/analyze_review_response.py`(`smj_review_analysis.json`)입니다. 뒤 파일에는 플랫폼별 가중 결합과 단순 평균의 구성 단위 비교, 사후 최적 가중치, 폴드별 가중치 변동도 들어 있습니다.
 
+### 8. 후속 실험: 종류가 다른 기반 모델의 결합 (2026년 11월, `smj-gpr` 브랜치)
+
+7번의 원고에는 넣지 않은 후속 연구용 예비 실험입니다. 기반 모델을 트리 세 가지에서 다른 종류로 넓히면 어떻게 되는지를 7번과 같은 데이터와 검증 절차(구성 단위 중첩 교차검증, 시드 10개, 타깃 log(y))로 봤습니다.
+
+- **후보 탐색**: 트리 4종(XGB·GB·RF·ExtraTrees), 플랫폼별 XGB, 선형 2종, kNN, SVR, MLP, 가우시안 과정 회귀(GPR)의 11종을 비교했습니다. 시간 예측은 GPR(학습 9.94%, 추론 11.76%), MLP, SVR이 트리 계열(13.8~17.6%)보다 정확했고, 피크 메모리는 ExtraTrees(3.75%)가 가장 정확했습니다.
+- **고른 구성**: ExtraTrees, GPR(Matérn 5/2 커널), MLP(초기값 3개 평균)의 로그 예측을 플랫폼별 가중치로 결합했고, 가중치는 로그 절대 오차 기준으로 학습했습니다. GPR과 MLP의 입력에는 부호를 유지한 log1p 변환과 표준화를 적용했습니다.
+
+| 방법 (MAPE %) | 학습 시간 | 추론 시간 | 피크 메모리 |
+|---|---|---|---|
+| XGB | 16.99 | 17.33 | 4.61 |
+| ExtraTrees | 13.84 | 15.62 | 3.75 |
+| GPR | 9.61 | 11.16 | 5.15 |
+| MLP (초기값 3개 평균) | 9.63 | 11.95 | 4.59 |
+| 세 모델의 단순 평균 | 10.22 | 11.82 | 4.09 |
+| 세 모델의 플랫폼별 가중 결합 | 9.50 | 11.26 | 3.72 |
+| (7번) XGB·GB·RF 플랫폼별 가중 결합 | 15.76 | 16.20 | 4.56 |
+
+- 플랫폼별 가중 결합은 같은 세 모델의 단순 평균보다 세 대상 모두 낮았습니다(시드 10개 모두). 하지만 대상별로 가장 정확한 단일 모델(시간은 GPR, 메모리는 ExtraTrees)과의 차이는 0.1%p 안팎이었습니다. 이 데이터에서는 결합 방식보다 기반 모델의 종류가 훨씬 큰 차이를 냈습니다.
+- 학습에 없던 조건은 예측하지 못했습니다. 플랫폼 하나를 학습에서 빼면 그 플랫폼의 시간 MAPE가 46~351%, 모델 계열 하나를 빼면 13~459%였습니다.
+- 계산 비용(Apple M4, 모델당 스레드 1개)은 한 번 학습에 13~23초(XGB 하나 0.8~1.6초), 구성 1개 예측에 약 4.2 ms였습니다.
+
+→ 후보 탐색은 `paper/smj/run_diverse_pool.py`와 `analyze_diverse_pool.py`·`analyze_pool_extra.py`·`analyze_pool_l1.py`, 구성 확정과 점검은 `select_final_config.py`·`run_final_checks.py`·`analyze_final_method.py`·`measure_overhead_final.py`, 고른 구성의 실험은 `run_smj_final.py`·`analyze_smj_final.py`·`measure_cost_final.py`·`make_fig_smj_final.py`입니다. 결과는 `paper/smj/results/`의 `pool*_*.npz`, `final_*_*.npz`, `smjfinal_*_*.npz`와 `smj_pool_*.json`, `smj_final_*.json`, `smj_cost_final.json`, `smj_overhead_final.json`입니다. 위 표는 `smj_final_analysis.json`의 값입니다.
+
+이 스크립트와 결과 파일에서 '제안 구성', '제안 모델', `new`는 이 실험의 ExtraTrees·GPR·MLP 결합을 가리키고, '원고의 제안', `old`는 7번의 XGB·GB·RF 결합을 가리킵니다.
+
 ## 설치
 
 ```bash
@@ -137,6 +162,11 @@ python paper/smj/analyze_smj_results.py   # 구간별·플랫폼별 분석 → p
 python paper/smj/make_fig_smj_scatter.py  # 실측 대 예측 산점도 → paper/smj/figures/
 python paper/smj/measure_overhead.py      # 예측기 학습·예측 비용 → paper/smj/results/smj_overhead.json
 python paper/smj/analyze_review_response.py   # 오차 상관 등 → paper/smj/results/smj_review_analysis.json
+# 9. (후속 실험, 원고에 없음) 종류가 다른 기반 모델의 결합 → paper/smj/results/
+python paper/smj/run_diverse_pool.py --seeds 10 --jobs 8   # 후보 11종 → pool_*.npz, pool_lofo_*.npz
+python paper/smj/analyze_diverse_pool.py                   # → smj_pool_analysis.json
+python paper/smj/run_smj_final.py                          # ExtraTrees·GPR·MLP (8코어 약 25분) → smjfinal_*.npz
+python paper/smj/analyze_smj_final.py                      # → smj_final_analysis.json
 ```
 
 다시 돌리면 논문 표와 값이 다를 수 있습니다.

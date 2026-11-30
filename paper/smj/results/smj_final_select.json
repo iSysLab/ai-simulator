@@ -1,0 +1,2391 @@
+{
+ "avg_train": {
+  "single": {
+   "xgb": [
+    16.9935251678467,
+    16.97726922412314
+   ],
+   "et": [
+    13.836263120108338,
+    13.85513399234829
+   ],
+   "gpr": [
+    9.94331193338004,
+    10.03437448812752
+   ],
+   "gpr_m52": [
+    9.60755877576783,
+    9.724969476109552
+   ],
+   "mlp": [
+    10.504997325854308,
+    10.34434249302716
+   ],
+   "mlp3": [
+    9.632298267216406,
+    9.827316074071003
+   ]
+  },
+  "cand": {
+   "A  xgb+et+gpr+mlp · 플랫폼별": {
+    "explore": 9.978244166303627,
+    "confirm": 9.875108082676512,
+    "n_models": 4,
+    "mode": "pw_l1",
+    "vs_avg_explore": {
+     "delta": -1.081979228441326,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 117,
+     "p": 2.1859784686425548e-10
+    },
+    "vs_sel_explore": {
+     "delta": -0.5168353759717441,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 105,
+     "p": 3.942481151295188e-07
+    },
+    "vs_best_single_explore": {
+     "delta": 0.37068539053579885,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 57,
+     "p": 0.0001261024960213791
+    },
+    "vs_gpr_explore": {
+     "delta": 0.03493223292358731,
+     "wins": 6,
+     "n_seeds": 10,
+     "cfg_better": 69,
+     "p": 0.19500253007993518
+    },
+    "vs_paper_explore": {
+     "delta": -5.785384727507262,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 141,
+     "p": 4.750612650818131e-24
+    },
+    "vs_avg_confirm": {
+     "delta": -1.198585961177723,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 123,
+     "p": 5.231656871926159e-13
+    },
+    "vs_sel_confirm": {
+     "delta": -0.41933729498415995,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 107,
+     "p": 7.473423766955835e-06
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.15013860656696157,
+     "wins": 3,
+     "n_seeds": 10,
+     "cfg_better": 59,
+     "p": 0.01861545023830812
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.15926640545100862,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 74,
+     "p": 0.5661390897808141
+    },
+    "vs_paper_confirm": {
+     "delta": -6.1930745696860345,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 148,
+     "p": 1.2464516598747224e-24
+    }
+   },
+   "C  xgb+et+gpr+mlp · 공통": {
+    "explore": 9.926959102364284,
+    "confirm": 9.833871250216518,
+    "n_models": 4,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -1.1332642923806682,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 117,
+     "p": 1.311850087262135e-10
+    },
+    "vs_sel_explore": {
+     "delta": -0.5681204399110863,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 117,
+     "p": 1.9674424487619616e-09
+    },
+    "vs_best_single_explore": {
+     "delta": 0.3194003265964566,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 63,
+     "p": 0.0004857655694674087
+    },
+    "vs_gpr_explore": {
+     "delta": -0.01635283101575489,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 76,
+     "p": 0.3764315986162299
+    },
+    "vs_paper_explore": {
+     "delta": -5.836669791446605,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 141,
+     "p": 4.835573594197207e-24
+    },
+    "vs_avg_confirm": {
+     "delta": -1.2398227936377157,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 117,
+     "p": 7.100899096417395e-13
+    },
+    "vs_sel_confirm": {
+     "delta": -0.4605741274441527,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 110,
+     "p": 1.1746718627472114e-07
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.10890177410696875,
+     "wins": 5,
+     "n_seeds": 10,
+     "cfg_better": 64,
+     "p": 0.028027319743606748
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.20050323791100144,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 80,
+     "p": 0.9080933814029282
+    },
+    "vs_paper_confirm": {
+     "delta": -6.234311402146028,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 147,
+     "p": 1.1600585325615069e-24
+    }
+   },
+   "B  et+gpr+mlp · 플랫폼별": {
+    "explore": 9.93091120747334,
+    "confirm": 9.862921091138553,
+    "n_models": 3,
+    "mode": "pw_l1",
+    "vs_avg_explore": {
+     "delta": -0.4876619363346414,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 97,
+     "p": 0.00014616708953567165
+    },
+    "vs_sel_explore": {
+     "delta": -0.564168334802029,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 109,
+     "p": 8.366417142677849e-09
+    },
+    "vs_best_single_explore": {
+     "delta": 0.32335243170551387,
+     "wins": 3,
+     "n_seeds": 10,
+     "cfg_better": 63,
+     "p": 0.0026031494293263344
+    },
+    "vs_gpr_explore": {
+     "delta": -0.012400725906697652,
+     "wins": 6,
+     "n_seeds": 10,
+     "cfg_better": 74,
+     "p": 0.4771520126288682
+    },
+    "vs_paper_explore": {
+     "delta": -5.832717686337547,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 141,
+     "p": 7.01155531858124e-24
+    },
+    "vs_avg_confirm": {
+     "delta": -0.6209230869311073,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 100,
+     "p": 7.218072853509602e-07
+    },
+    "vs_sel_confirm": {
+     "delta": -0.4315242865221213,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 110,
+     "p": 1.2162078846230452e-06
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.13795161502900016,
+     "wins": 3,
+     "n_seeds": 10,
+     "cfg_better": 57,
+     "p": 0.058807146228849534
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.17145339698897005,
+     "wins": 6,
+     "n_seeds": 10,
+     "cfg_better": 80,
+     "p": 0.8751599713444164
+    },
+    "vs_paper_confirm": {
+     "delta": -6.205261561223996,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 145,
+     "p": 2.132949185544866e-24
+    }
+   },
+   "D  et+gpr+mlp · 공통": {
+    "explore": 9.907973864107072,
+    "confirm": 9.81370363945714,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.5105992797009102,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 96,
+     "p": 0.000255306856955282
+    },
+    "vs_sel_explore": {
+     "delta": -0.587105678168298,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 122,
+     "p": 1.8450726415658308e-10
+    },
+    "vs_best_single_explore": {
+     "delta": 0.300415088339245,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 64,
+     "p": 0.0015945059683270357
+    },
+    "vs_gpr_explore": {
+     "delta": -0.035338069272966524,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 77,
+     "p": 0.5684912612851621
+    },
+    "vs_paper_explore": {
+     "delta": -5.855655029703817,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 141,
+     "p": 6.649623200133405e-24
+    },
+    "vs_avg_confirm": {
+     "delta": -0.6701405386125192,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 100,
+     "p": 3.895465470218371e-06
+    },
+    "vs_sel_confirm": {
+     "delta": -0.4807417382035332,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 120,
+     "p": 1.825436330551899e-09
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.08873416334758825,
+     "wins": 5,
+     "n_seeds": 10,
+     "cfg_better": 61,
+     "p": 0.0674187143158035
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.22067084867038195,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 82,
+     "p": 0.9204873823329448
+    },
+    "vs_paper_confirm": {
+     "delta": -6.254479012905408,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 147,
+     "p": 1.518295011531082e-24
+    }
+   },
+   "D3 et+gpr+mlp3 · 공통": {
+    "explore": 9.55366546419376,
+    "confirm": 9.715725597327742,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.7515660734195058,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 100,
+     "p": 1.1140716177746005e-06
+    },
+    "vs_sel_explore": {
+     "delta": -0.09680343659143187,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 93,
+     "p": 0.008825235143729368
+    },
+    "vs_best_single_explore": {
+     "delta": -0.05389331157407007,
+     "wins": 6,
+     "n_seeds": 10,
+     "cfg_better": 75,
+     "p": 0.620157567893086
+    },
+    "vs_gpr_explore": {
+     "delta": -0.3896464691862816,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 88,
+     "p": 0.08089010962757383
+    },
+    "vs_paper_explore": {
+     "delta": -6.209963429617131,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 146,
+     "p": 6.5188125279967145e-25
+    },
+    "vs_avg_confirm": {
+     "delta": -0.7464800013609517,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 104,
+     "p": 1.205602200611756e-06
+    },
+    "vs_sel_confirm": {
+     "delta": -0.11159047674326121,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 95,
+     "p": 0.004878959379998571
+    },
+    "vs_best_single_confirm": {
+     "delta": -0.009243878781810011,
+     "wins": 6,
+     "n_seeds": 10,
+     "cfg_better": 71,
+     "p": 0.4260585015814301
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.3186488907997802,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 86,
+     "p": 0.15084952971090795
+    },
+    "vs_paper_confirm": {
+     "delta": -6.352457055034806,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 148,
+     "p": 6.287527917077346e-25
+    }
+   },
+   "B3 et+gpr+mlp3 · 플랫폼별": {
+    "explore": 9.572322164197264,
+    "confirm": 9.752164985052291,
+    "n_models": 3,
+    "mode": "pw_l1",
+    "vs_avg_explore": {
+     "delta": -0.7329093734159992,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 106,
+     "p": 1.516688834678705e-07
+    },
+    "vs_sel_explore": {
+     "delta": -0.07814673658792533,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 91,
+     "p": 0.021783630970728097
+    },
+    "vs_best_single_explore": {
+     "delta": -0.03523661157056353,
+     "wins": 6,
+     "n_seeds": 10,
+     "cfg_better": 72,
+     "p": 0.6788483264256898
+    },
+    "vs_gpr_explore": {
+     "delta": -0.37098976918277504,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 88,
+     "p": 0.04430939081457084
+    },
+    "vs_paper_explore": {
+     "delta": -6.1913067296136255,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 145,
+     "p": 5.744282804859437e-25
+    },
+    "vs_avg_confirm": {
+     "delta": -0.7100406136364018,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 103,
+     "p": 1.3670807774212106e-07
+    },
+    "vs_sel_confirm": {
+     "delta": -0.0751510890187113,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 93,
+     "p": 0.039090588830387955
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.0271955089427399,
+     "wins": 5,
+     "n_seeds": 10,
+     "cfg_better": 67,
+     "p": 0.36713641554668575
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.2822095030752303,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 84,
+     "p": 0.23815547234273282
+    },
+    "vs_paper_confirm": {
+     "delta": -6.3160176673102555,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 149,
+     "p": 7.39669326774546e-25
+    }
+   },
+   "Dm et+gprM+mlp · 공통": {
+    "explore": 9.763258752968675,
+    "confirm": 9.655810470725516,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.5682801130099853,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 103,
+     "p": 2.4906829928600792e-06
+    },
+    "vs_sel_explore": {
+     "delta": -0.7250807927390625,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 119,
+     "p": 9.580717887177723e-14
+    },
+    "vs_best_single_explore": {
+     "delta": 0.15569997720084636,
+     "wins": 5,
+     "n_seeds": 10,
+     "cfg_better": 72,
+     "p": 0.048500097135263674
+    },
+    "vs_gpr_explore": {
+     "delta": -0.18005318041136514,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 84,
+     "p": 0.5189772431608742
+    },
+    "vs_paper_explore": {
+     "delta": -6.000370140842215,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 143,
+     "p": 1.6605427843527466e-24
+    },
+    "vs_avg_confirm": {
+     "delta": -0.7533701446567653,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 108,
+     "p": 8.19600762367996e-09
+    },
+    "vs_sel_confirm": {
+     "delta": -0.5698983283166751,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 117,
+     "p": 5.142419210341626e-09
+    },
+    "vs_best_single_confirm": {
+     "delta": -0.06915900538403505,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 71,
+     "p": 0.5970753407773286
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.37856401740200524,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 85,
+     "p": 0.1116003637225953
+    },
+    "vs_paper_confirm": {
+     "delta": -6.41237218163703,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 149,
+     "p": 5.955762212265279e-25
+    }
+   },
+   "D3m et+gprM+mlp3 · 공통": {
+    "explore": 9.531646906645445,
+    "confirm": 9.656309182476878,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.6911921893982569,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 104,
+     "p": 6.659937135886427e-07
+    },
+    "vs_sel_explore": {
+     "delta": -0.1513893976610376,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 110,
+     "p": 4.951761779913773e-05
+    },
+    "vs_best_single_explore": {
+     "delta": -0.07591186912238346,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 78,
+     "p": 0.9122223808029992
+    },
+    "vs_gpr_explore": {
+     "delta": -0.411665026734595,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 91,
+     "p": 0.048500097135263674
+    },
+    "vs_paper_explore": {
+     "delta": -6.231981987165446,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 147,
+     "p": 4.458407593088355e-25
+    },
+    "vs_avg_confirm": {
+     "delta": -0.7317922704207527,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 111,
+     "p": 1.0182655249284672e-07
+    },
+    "vs_sel_confirm": {
+     "delta": -0.19114571923363055,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 94,
+     "p": 0.003965584782191711
+    },
+    "vs_best_single_confirm": {
+     "delta": -0.06866029363267127,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 75,
+     "p": 0.7845307854185468
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.37806530565064145,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 85,
+     "p": 0.04215526713091815
+    },
+    "vs_paper_confirm": {
+     "delta": -6.411873469885667,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 149,
+     "p": 5.153473774021119e-25
+    }
+   },
+   "E  et+gpr+gprM+mlp3 · 공통": {
+    "explore": 9.533446821607106,
+    "confirm": 9.667862516678218,
+    "n_models": 4,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.44081451115012416,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 97,
+     "p": 0.00025704071051934994
+    },
+    "vs_sel_explore": {
+     "delta": -0.14958948269937747,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 103,
+     "p": 0.00012172359874211013
+    },
+    "vs_best_single_explore": {
+     "delta": -0.07411195416072332,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 76,
+     "p": 0.894348593200387
+    },
+    "vs_gpr_explore": {
+     "delta": -0.40986511177293483,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 91,
+     "p": 0.039255741998590714
+    },
+    "vs_paper_explore": {
+     "delta": -6.230182072203785,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 147,
+     "p": 4.458407593088355e-25
+    },
+    "vs_avg_confirm": {
+     "delta": -0.468086619188092,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 98,
+     "p": 8.955502764515988e-05
+    },
+    "vs_sel_confirm": {
+     "delta": -0.17959238503229144,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 92,
+     "p": 0.003471774623124361
+    },
+    "vs_best_single_confirm": {
+     "delta": -0.05710695943133217,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 74,
+     "p": 0.7448031571759657
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.36651197144930237,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 88,
+     "p": 0.03425578093267835
+    },
+    "vs_paper_confirm": {
+     "delta": -6.400320135684328,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 149,
+     "p": 4.62293330743003e-25
+    }
+   },
+   "F  gpr+mlp3 · 공통": {
+    "explore": 9.534849696348576,
+    "confirm": 9.675338732227239,
+    "n_models": 2,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": 0.12305626995393393,
+     "wins": 1,
+     "n_seeds": 10,
+     "cfg_better": 66,
+     "p": 0.03155269492576152
+    },
+    "vs_sel_explore": {
+     "delta": -0.11561920443661418,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 97,
+     "p": 0.0007941849699221365
+    },
+    "vs_best_single_explore": {
+     "delta": -0.07270907941925238,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 76,
+     "p": 0.6916069641327938
+    },
+    "vs_gpr_explore": {
+     "delta": -0.4084622370314639,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 89,
+     "p": 0.05974261208994194
+    },
+    "vs_paper_explore": {
+     "delta": -6.228779197462314,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 146,
+     "p": 6.0643767294514215e-25
+    },
+    "vs_avg_confirm": {
+     "delta": 0.06805758973742577,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 68,
+     "p": 0.02529734248355863
+    },
+    "vs_sel_confirm": {
+     "delta": -0.15197734184376194,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 95,
+     "p": 0.00026054159306682973
+    },
+    "vs_best_single_confirm": {
+     "delta": -0.04963074388231074,
+     "wins": 6,
+     "n_seeds": 10,
+     "cfg_better": 71,
+     "p": 0.6067465930547928
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.3590357559002809,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 88,
+     "p": 0.0839551211859538
+    },
+    "vs_paper_confirm": {
+     "delta": -6.392843920135307,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 149,
+     "p": 6.758524119867726e-25
+    }
+   }
+  },
+  "paper": [
+   15.763628893810889,
+   16.068182652362545
+  ],
+  "best_single_explore": "gpr_m52"
+ },
+ "avg_infer": {
+  "single": {
+   "xgb": [
+    17.329289977585155,
+    17.542040817988525
+   ],
+   "et": [
+    15.615666795058676,
+    15.964352589934677
+   ],
+   "gpr": [
+    11.76055714524564,
+    12.044634417091109
+   ],
+   "gpr_m52": [
+    11.16108301015268,
+    11.460157071958283
+   ],
+   "mlp": [
+    13.284429181319945,
+    13.74943684767704
+   ],
+   "mlp3": [
+    11.948889638345314,
+    12.288100951404692
+   ]
+  },
+  "cand": {
+   "A  xgb+et+gpr+mlp · 플랫폼별": {
+    "explore": 11.661637767336636,
+    "confirm": 12.109027223033355,
+    "n_models": 4,
+    "mode": "pw_l1",
+    "vs_avg_explore": {
+     "delta": -0.7983175809723673,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 112,
+     "p": 8.701123516681376e-07
+    },
+    "vs_sel_explore": {
+     "delta": -0.450770158656122,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 95,
+     "p": 0.0009754076615270997
+    },
+    "vs_best_single_explore": {
+     "delta": 0.5005547571839571,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 51,
+     "p": 5.297405502991829e-06
+    },
+    "vs_gpr_explore": {
+     "delta": -0.09891937790900282,
+     "wins": 6,
+     "n_seeds": 10,
+     "cfg_better": 79,
+     "p": 0.8519588664273623
+    },
+    "vs_paper_explore": {
+     "delta": -4.535004305456552,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 128,
+     "p": 1.1467011006168257e-16
+    },
+    "vs_avg_confirm": {
+     "delta": -0.7308165278313259,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 106,
+     "p": 7.234046323362549e-06
+    },
+    "vs_sel_confirm": {
+     "delta": -0.23946179520999938,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 84,
+     "p": 0.2246218637230334
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.6488701510750714,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 43,
+     "p": 9.561075299601171e-09
+    },
+    "vs_gpr_confirm": {
+     "delta": 0.06439280594224464,
+     "wins": 4,
+     "n_seeds": 10,
+     "cfg_better": 72,
+     "p": 0.2737156318542624
+    },
+    "vs_paper_confirm": {
+     "delta": -4.081421889379394,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 130,
+     "p": 4.3979744359964364e-16
+    }
+   },
+   "C  xgb+et+gpr+mlp · 공통": {
+    "explore": 11.673388799562437,
+    "confirm": 12.040670037330537,
+    "n_models": 4,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.7865665487465672,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 112,
+     "p": 1.0946593742332344e-06
+    },
+    "vs_sel_explore": {
+     "delta": -0.4390191264303219,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 98,
+     "p": 6.180471939750612e-05
+    },
+    "vs_best_single_explore": {
+     "delta": 0.5123057894097572,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 53,
+     "p": 1.28175189892611e-06
+    },
+    "vs_gpr_explore": {
+     "delta": -0.08716834568320272,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 83,
+     "p": 0.5708480946761183
+    },
+    "vs_paper_explore": {
+     "delta": -4.523253273230752,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 128,
+     "p": 2.1729487922969343e-16
+    },
+    "vs_avg_confirm": {
+     "delta": -0.7991737135341417,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 108,
+     "p": 9.422906470893459e-07
+    },
+    "vs_sel_confirm": {
+     "delta": -0.3078189809128151,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 91,
+     "p": 0.019684309645073634
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.5805129653722556,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 48,
+     "p": 1.4064038343596472e-07
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.003964379760571113,
+     "wins": 5,
+     "n_seeds": 10,
+     "cfg_better": 74,
+     "p": 0.9965371985483482
+    },
+    "vs_paper_confirm": {
+     "delta": -4.1497790750822094,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 132,
+     "p": 4.2130307237031156e-16
+    }
+   },
+   "B  et+gpr+mlp · 플랫폼별": {
+    "explore": 11.705506908315098,
+    "confirm": 12.14453716317432,
+    "n_models": 3,
+    "mode": "pw_l1",
+    "vs_avg_explore": {
+     "delta": -0.43662749762178005,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 96,
+     "p": 0.005260806894878217
+    },
+    "vs_sel_explore": {
+     "delta": -0.4069010176776612,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 100,
+     "p": 2.9450282609044234e-05
+    },
+    "vs_best_single_explore": {
+     "delta": 0.544423898162418,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 58,
+     "p": 4.878679912507327e-05
+    },
+    "vs_gpr_explore": {
+     "delta": -0.055050236930541986,
+     "wins": 5,
+     "n_seeds": 10,
+     "cfg_better": 81,
+     "p": 0.42807940741459094
+    },
+    "vs_paper_explore": {
+     "delta": -4.491135164478092,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 126,
+     "p": 4.525691681727425e-16
+    },
+    "vs_avg_confirm": {
+     "delta": -0.4578051691211428,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 100,
+     "p": 0.002472308854551306
+    },
+    "vs_sel_confirm": {
+     "delta": -0.20395185506903424,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 85,
+     "p": 0.09069770588379748
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.6843800912160365,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 47,
+     "p": 4.948103442818295e-07
+    },
+    "vs_gpr_confirm": {
+     "delta": 0.09990274608320977,
+     "wins": 5,
+     "n_seeds": 10,
+     "cfg_better": 72,
+     "p": 0.7632654823056807
+    },
+    "vs_paper_confirm": {
+     "delta": -4.045911949238429,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 131,
+     "p": 2.2687796729727354e-15
+    }
+   },
+   "D  et+gpr+mlp · 공통": {
+    "explore": 11.676961228063265,
+    "confirm": 12.059489944408394,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.46517317787361245,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 98,
+     "p": 0.005289088266784209
+    },
+    "vs_sel_explore": {
+     "delta": -0.43544669792949353,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 101,
+     "p": 4.563843805711725e-06
+    },
+    "vs_best_single_explore": {
+     "delta": 0.5158782179105856,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 57,
+     "p": 1.5600963296841565e-05
+    },
+    "vs_gpr_explore": {
+     "delta": -0.08359591718237436,
+     "wins": 6,
+     "n_seeds": 10,
+     "cfg_better": 83,
+     "p": 0.3053131629820387
+    },
+    "vs_paper_explore": {
+     "delta": -4.519680844729924,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 128,
+     "p": 3.301004561840085e-16
+    },
+    "vs_avg_confirm": {
+     "delta": -0.5428523878870692,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 96,
+     "p": 0.0007793639969059142
+    },
+    "vs_sel_confirm": {
+     "delta": -0.28899907383496065,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 89,
+     "p": 0.010527879523881888
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.5993328724501101,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 50,
+     "p": 4.164579675348925e-06
+    },
+    "vs_gpr_confirm": {
+     "delta": 0.014855527317283368,
+     "wins": 6,
+     "n_seeds": 10,
+     "cfg_better": 76,
+     "p": 0.682666468237658
+    },
+    "vs_paper_confirm": {
+     "delta": -4.130959168004355,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 131,
+     "p": 1.0327024034445205e-15
+    }
+   },
+   "D3 et+gpr+mlp3 · 공통": {
+    "explore": 11.539686205706165,
+    "confirm": 11.82565946089309,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.3928457264584235,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 94,
+     "p": 0.016787209721261995
+    },
+    "vs_sel_explore": {
+     "delta": -0.46453981408305756,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 111,
+     "p": 1.2724111680229822e-08
+    },
+    "vs_best_single_explore": {
+     "delta": 0.3786031955534833,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 63,
+     "p": 0.0016232188279137428
+    },
+    "vs_gpr_explore": {
+     "delta": -0.22087093953947665,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 84,
+     "p": 0.1646305296690489
+    },
+    "vs_paper_explore": {
+     "delta": -4.656955867087026,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 126,
+     "p": 1.9636006509739808e-16
+    },
+    "vs_avg_confirm": {
+     "delta": -0.49181545069274274,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 95,
+     "p": 0.0017021287789489288
+    },
+    "vs_sel_confirm": {
+     "delta": -0.4546345788130187,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 116,
+     "p": 4.3263029146430504e-10
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.3655023889348083,
+     "wins": 1,
+     "n_seeds": 10,
+     "cfg_better": 57,
+     "p": 0.00017157497160778858
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.2189749561980184,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 83,
+     "p": 0.1196317798669355
+    },
+    "vs_paper_confirm": {
+     "delta": -4.364789651519658,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 131,
+     "p": 2.817684982669495e-16
+    }
+   },
+   "B3 et+gpr+mlp3 · 플랫폼별": {
+    "explore": 11.545663553175377,
+    "confirm": 11.87717431039964,
+    "n_models": 3,
+    "mode": "pw_l1",
+    "vs_avg_explore": {
+     "delta": -0.3868683789892108,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 93,
+     "p": 0.016316794179690897
+    },
+    "vs_sel_explore": {
+     "delta": -0.45856246661384487,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 110,
+     "p": 5.0324100330532234e-08
+    },
+    "vs_best_single_explore": {
+     "delta": 0.384580543022696,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 67,
+     "p": 0.013142984056961075
+    },
+    "vs_gpr_explore": {
+     "delta": -0.21489359207026393,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 75,
+     "p": 0.26468853682758053
+    },
+    "vs_paper_explore": {
+     "delta": -4.650978519617814,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 127,
+     "p": 2.7773739468138286e-16
+    },
+    "vs_avg_confirm": {
+     "delta": -0.4403006011861937,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 99,
+     "p": 0.0029003919647854026
+    },
+    "vs_sel_confirm": {
+     "delta": -0.40311972930646967,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 103,
+     "p": 2.688762492043601e-06
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.4170172384413574,
+     "wins": 1,
+     "n_seeds": 10,
+     "cfg_better": 59,
+     "p": 0.000521642956862076
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.16746010669146932,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 80,
+     "p": 0.29558966544540055
+    },
+    "vs_paper_confirm": {
+     "delta": -4.313274802013108,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 130,
+     "p": 7.042468885970274e-16
+    }
+   },
+   "Dm et+gprM+mlp · 공통": {
+    "explore": 11.231699962059432,
+    "confirm": 11.614735454534555,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.817406170084072,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 100,
+     "p": 3.3515227125565615e-05
+    },
+    "vs_sel_explore": {
+     "delta": -0.23103469654250935,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 97,
+     "p": 0.0003713336254274192
+    },
+    "vs_best_single_explore": {
+     "delta": 0.0706169519067533,
+     "wins": 4,
+     "n_seeds": 10,
+     "cfg_better": 74,
+     "p": 0.2783072023359239
+    },
+    "vs_gpr_explore": {
+     "delta": -0.5288571831862067,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 91,
+     "p": 0.000987536464573738
+    },
+    "vs_paper_explore": {
+     "delta": -4.964942110733757,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 129,
+     "p": 2.805625113274163e-18
+    },
+    "vs_avg_confirm": {
+     "delta": -0.9061917950613528,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 105,
+     "p": 2.711682254713972e-06
+    },
+    "vs_sel_confirm": {
+     "delta": -0.04693299030341791,
+     "wins": 4,
+     "n_seeds": 10,
+     "cfg_better": 88,
+     "p": 0.034108732481470685
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.1545783825762724,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 65,
+     "p": 0.03652734941712179
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.4298989625565543,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 87,
+     "p": 0.01555847722230864
+    },
+    "vs_paper_confirm": {
+     "delta": -4.575713657878192,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 131,
+     "p": 1.3394850839787919e-17
+    }
+   },
+   "D3m et+gprM+mlp3 · 공통": {
+    "explore": 11.264023525834064,
+    "confirm": 11.559735730016001,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.5567876476913034,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 101,
+     "p": 0.0013240019753825408
+    },
+    "vs_sel_explore": {
+     "delta": -0.37702550119175215,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 111,
+     "p": 2.9786858004770926e-09
+    },
+    "vs_best_single_explore": {
+     "delta": 0.10294051568138371,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 69,
+     "p": 0.3036780117836805
+    },
+    "vs_gpr_explore": {
+     "delta": -0.49653361941157625,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 94,
+     "p": 0.0020784308487032956
+    },
+    "vs_paper_explore": {
+     "delta": -4.932618546959126,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 130,
+     "p": 5.327479198880177e-18
+    },
+    "vs_avg_confirm": {
+     "delta": -0.6610207884843907,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 106,
+     "p": 4.951761779913773e-05
+    },
+    "vs_sel_confirm": {
+     "delta": -0.3146425703170074,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 105,
+     "p": 3.2659786219052574e-08
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.09957865805771889,
+     "wins": 4,
+     "n_seeds": 10,
+     "cfg_better": 70,
+     "p": 0.16621846415534536
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.48489868707510786,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 88,
+     "p": 0.004282287054819846
+    },
+    "vs_paper_confirm": {
+     "delta": -4.630713382396746,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 129,
+     "p": 1.2613290970131919e-17
+    }
+   },
+   "E  et+gpr+gprM+mlp3 · 공통": {
+    "explore": 11.281569909860997,
+    "confirm": 11.580807557253163,
+    "n_models": 4,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.2575871163675963,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 91,
+     "p": 0.04268531623619639
+    },
+    "vs_sel_explore": {
+     "delta": -0.4109426329232912,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 116,
+     "p": 1.2390359911903315e-10
+    },
+    "vs_best_single_explore": {
+     "delta": 0.12048689970831834,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 61,
+     "p": 0.12004493732372092
+    },
+    "vs_gpr_explore": {
+     "delta": -0.4789872353846416,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 93,
+     "p": 0.0018379156234845572
+    },
+    "vs_paper_explore": {
+     "delta": -4.915072162932192,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 129,
+     "p": 8.91862134174256e-18
+    },
+    "vs_avg_confirm": {
+     "delta": -0.34336055956506895,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 98,
+     "p": 0.0008402320460639504
+    },
+    "vs_sel_confirm": {
+     "delta": -0.39085959413270466,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 113,
+     "p": 1.326906809534724e-10
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.12065048529488002,
+     "wins": 4,
+     "n_seeds": 10,
+     "cfg_better": 65,
+     "p": 0.05071727514343688
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.4638268598379467,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 89,
+     "p": 0.0036499906603632178
+    },
+    "vs_paper_confirm": {
+     "delta": -4.609641555159586,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 129,
+     "p": 2.2286077082396002e-17
+    }
+   },
+   "F  gpr+mlp3 · 공통": {
+    "explore": 11.504895179457762,
+    "confirm": 11.799692584876087,
+    "n_models": 2,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": 0.10786755233244794,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 61,
+     "p": 3.6423660614258975e-05
+    },
+    "vs_sel_explore": {
+     "delta": -0.49933084033145914,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 116,
+     "p": 1.2377286612420413e-12
+    },
+    "vs_best_single_explore": {
+     "delta": 0.34381216930508174,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 66,
+     "p": 0.002486543605435512
+    },
+    "vs_gpr_explore": {
+     "delta": -0.2556619657878782,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 88,
+     "p": 0.07531708337082704
+    },
+    "vs_paper_explore": {
+     "delta": -4.691746893335429,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 126,
+     "p": 7.561065263982406e-16
+    },
+    "vs_avg_confirm": {
+     "delta": 0.06859892788077637,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 74,
+     "p": 0.06140936768741074
+    },
+    "vs_sel_confirm": {
+     "delta": -0.48060145483002226,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 121,
+     "p": 1.9612826681464167e-14
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.3395355129178048,
+     "wins": 1,
+     "n_seeds": 10,
+     "cfg_better": 62,
+     "p": 0.0011943007154178325
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.24494183221502192,
+     "wins": 8,
+     "n_seeds": 10,
+     "cfg_better": 85,
+     "p": 0.02890705055579618
+    },
+    "vs_paper_confirm": {
+     "delta": -4.39075652753666,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 127,
+     "p": 1.2062494169317947e-15
+    }
+   }
+  },
+  "paper": [
+   16.19664207279319,
+   16.19044911241275
+  ],
+  "best_single_explore": "gpr_m52"
+ },
+ "peak_mem": {
+  "single": {
+   "xgb": [
+    4.605762013927768,
+    4.561645561377148
+   ],
+   "et": [
+    3.752574001607967,
+    3.8962766806009563
+   ],
+   "gpr": [
+    5.768300065025256,
+    5.684786851226415
+   ],
+   "gpr_m52": [
+    5.147666307176978,
+    5.080698464674713
+   ],
+   "mlp": [
+    4.998662991831351,
+    5.152248323102556
+   ],
+   "mlp3": [
+    4.594526317380757,
+    4.679115877307693
+   ]
+  },
+  "cand": {
+   "A  xgb+et+gpr+mlp · 플랫폼별": {
+    "explore": 3.928543641411803,
+    "confirm": 3.98290871662039,
+    "n_models": 4,
+    "mode": "pw_l1",
+    "vs_avg_explore": {
+     "delta": -0.1925574749047953,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 93,
+     "p": 0.010686602849872546
+    },
+    "vs_sel_explore": {
+     "delta": -0.9482614901764187,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 138,
+     "p": 9.764106528937251e-18
+    },
+    "vs_best_single_explore": {
+     "delta": 0.17596963980383631,
+     "wins": 1,
+     "n_seeds": 10,
+     "cfg_better": 32,
+     "p": 6.355564613674746e-08
+    },
+    "vs_gpr_explore": {
+     "delta": -1.8397564236134532,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 131,
+     "p": 7.669211691121439e-16
+    },
+    "vs_paper_explore": {
+     "delta": -0.6265522877257483,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 87,
+     "p": 0.027050262059808712
+    },
+    "vs_avg_confirm": {
+     "delta": -0.21354470045299068,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 97,
+     "p": 0.002293920064231022
+    },
+    "vs_sel_confirm": {
+     "delta": -1.0439549884077335,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 139,
+     "p": 9.908567398160683e-17
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.08663203601943263,
+     "wins": 3,
+     "n_seeds": 10,
+     "cfg_better": 37,
+     "p": 1.943282403008218e-06
+    },
+    "vs_gpr_confirm": {
+     "delta": -1.7018781346060243,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 126,
+     "p": 1.9349697489215027e-14
+    },
+    "vs_paper_confirm": {
+     "delta": -0.5165930876615996,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 89,
+     "p": 0.045985306517827146
+    }
+   },
+   "C  xgb+et+gpr+mlp · 공통": {
+    "explore": 4.0194231248337475,
+    "confirm": 4.04926958511568,
+    "n_models": 4,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.10167799148285099,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 85,
+     "p": 0.06664205054241296
+    },
+    "vs_sel_explore": {
+     "delta": -0.8573820067544741,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 143,
+     "p": 1.9776319801460555e-17
+    },
+    "vs_best_single_explore": {
+     "delta": 0.26684912322578064,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 26,
+     "p": 4.681343360101745e-09
+    },
+    "vs_gpr_explore": {
+     "delta": -1.748876940191509,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 126,
+     "p": 3.3510742955797606e-15
+    },
+    "vs_paper_explore": {
+     "delta": -0.5356728043038042,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 88,
+     "p": 0.04751952654118382
+    },
+    "vs_avg_confirm": {
+     "delta": -0.14718383195769985,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 99,
+     "p": 0.0008942929029109614
+    },
+    "vs_sel_confirm": {
+     "delta": -0.9775941199124427,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 140,
+     "p": 1.3266625343317002e-16
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.15299290451472344,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 34,
+     "p": 7.891065348693959e-07
+    },
+    "vs_gpr_confirm": {
+     "delta": -1.6355172661107336,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 124,
+     "p": 5.3557389103875006e-14
+    },
+    "vs_paper_confirm": {
+     "delta": -0.45023221916630873,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 87,
+     "p": 0.036217246002892216
+    }
+   },
+   "B  et+gpr+mlp · 플랫폼별": {
+    "explore": 3.885511617957234,
+    "confirm": 3.991029659492971,
+    "n_models": 3,
+    "mode": "pw_l1",
+    "vs_avg_explore": {
+     "delta": -0.43485752111621334,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 113,
+     "p": 2.7054391214383757e-07
+    },
+    "vs_sel_explore": {
+     "delta": -1.0502620260224595,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 140,
+     "p": 1.626214670998696e-16
+    },
+    "vs_best_single_explore": {
+     "delta": 0.13293761634926757,
+     "wins": 5,
+     "n_seeds": 10,
+     "cfg_better": 32,
+     "p": 1.6353160418061377e-07
+    },
+    "vs_gpr_explore": {
+     "delta": -1.8827884470680218,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 130,
+     "p": 1.5541490000138431e-15
+    },
+    "vs_paper_explore": {
+     "delta": -0.6695843111803171,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 91,
+     "p": 0.009191100769188092
+    },
+    "vs_avg_confirm": {
+     "delta": -0.4027138790149956,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 113,
+     "p": 3.676762877233596e-08
+    },
+    "vs_sel_confirm": {
+     "delta": -1.0473557553457242,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 141,
+     "p": 3.3972696147041903e-16
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.09475297889201459,
+     "wins": 3,
+     "n_seeds": 10,
+     "cfg_better": 33,
+     "p": 9.590957780801992e-07
+    },
+    "vs_gpr_confirm": {
+     "delta": -1.6937571917334424,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 125,
+     "p": 1.2885303899952961e-14
+    },
+    "vs_paper_confirm": {
+     "delta": -0.5084721447890177,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 85,
+     "p": 0.09542996843502753
+    }
+   },
+   "D  et+gpr+mlp · 공통": {
+    "explore": 4.004451865227531,
+    "confirm": 4.053757564829267,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.3159172738459167,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 107,
+     "p": 3.406385355807064e-06
+    },
+    "vs_sel_explore": {
+     "delta": -0.931321778752163,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 141,
+     "p": 3.116469312491046e-16
+    },
+    "vs_best_single_explore": {
+     "delta": 0.25187786361956416,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 29,
+     "p": 5.19629855210221e-09
+    },
+    "vs_gpr_explore": {
+     "delta": -1.7638481997977256,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 129,
+     "p": 1.4560969651528295e-14
+    },
+    "vs_paper_explore": {
+     "delta": -0.5506440639100205,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 87,
+     "p": 0.05496607405730207
+    },
+    "vs_avg_confirm": {
+     "delta": -0.3399859736786996,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 115,
+     "p": 2.5737060724052214e-08
+    },
+    "vs_sel_confirm": {
+     "delta": -0.9846278500094279,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 142,
+     "p": 1.7146644942298261e-15
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.15748088422831058,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 32,
+     "p": 2.0994196461612137e-06
+    },
+    "vs_gpr_confirm": {
+     "delta": -1.6310292863971463,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 126,
+     "p": 4.2147633103312265e-14
+    },
+    "vs_paper_confirm": {
+     "delta": -0.4457442394527217,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 83,
+     "p": 0.12045921129664118
+    }
+   },
+   "D3 et+gpr+mlp3 · 공통": {
+    "explore": 3.940709987082284,
+    "confirm": 3.9920245080186434,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.30517553750337817,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 107,
+     "p": 1.3428003418220845e-05
+    },
+    "vs_sel_explore": {
+     "delta": -0.6494214934475854,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 137,
+     "p": 2.8991876412436374e-13
+    },
+    "vs_best_single_explore": {
+     "delta": 0.18813598547431684,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 30,
+     "p": 4.3883423882464404e-08
+    },
+    "vs_gpr_explore": {
+     "delta": -1.8275900779429726,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 132,
+     "p": 6.943036619754555e-16
+    },
+    "vs_paper_explore": {
+     "delta": -0.6143859420552678,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 87,
+     "p": 0.038435864812575916
+    },
+    "vs_avg_confirm": {
+     "delta": -0.3059825264350401,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 110,
+     "p": 7.961595687974092e-07
+    },
+    "vs_sel_confirm": {
+     "delta": -0.6870913692890486,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 139,
+     "p": 2.0442522635072613e-13
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.09574782741768666,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 36,
+     "p": 8.577940231716087e-06
+    },
+    "vs_gpr_confirm": {
+     "delta": -1.6927623432077703,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 130,
+     "p": 4.360664345512546e-15
+    },
+    "vs_paper_confirm": {
+     "delta": -0.5074772962633456,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 78,
+     "p": 0.08775651435070442
+    }
+   },
+   "B3 et+gpr+mlp3 · 플랫폼별": {
+    "explore": 3.7380973095663577,
+    "confirm": 3.836223860705702,
+    "n_models": 3,
+    "mode": "pw_l1",
+    "vs_avg_explore": {
+     "delta": -0.5077882150193036,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 118,
+     "p": 1.4815274379772844e-08
+    },
+    "vs_sel_explore": {
+     "delta": -0.8520341709635106,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 136,
+     "p": 1.4196511975632387e-13
+    },
+    "vs_best_single_explore": {
+     "delta": -0.014476692041608485,
+     "wins": 7,
+     "n_seeds": 10,
+     "cfg_better": 37,
+     "p": 3.052919721189665e-06
+    },
+    "vs_gpr_explore": {
+     "delta": -2.030202755458898,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 138,
+     "p": 1.8351576996871138e-17
+    },
+    "vs_paper_explore": {
+     "delta": -0.8169986195711931,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 93,
+     "p": 0.0009936530926232547
+    },
+    "vs_avg_confirm": {
+     "delta": -0.4617831737479811,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 114,
+     "p": 1.1610221450282844e-08
+    },
+    "vs_sel_confirm": {
+     "delta": -0.8428920166019896,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 134,
+     "p": 2.746450160904043e-14
+    },
+    "vs_best_single_confirm": {
+     "delta": -0.06005281989525444,
+     "wins": 5,
+     "n_seeds": 10,
+     "cfg_better": 36,
+     "p": 1.7965742643055502e-05
+    },
+    "vs_gpr_confirm": {
+     "delta": -1.8485629905207113,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 132,
+     "p": 3.431113210656367e-17
+    },
+    "vs_paper_confirm": {
+     "delta": -0.6632779435762867,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 95,
+     "p": 0.003589681573685367
+    }
+   },
+   "Dm et+gprM+mlp · 공통": {
+    "explore": 3.989909726628736,
+    "confirm": 4.065518808491625,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.17906937857241195,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 101,
+     "p": 0.00011420060263458332
+    },
+    "vs_sel_explore": {
+     "delta": -1.0344845181752322,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 142,
+     "p": 4.153102854644045e-16
+    },
+    "vs_best_single_explore": {
+     "delta": 0.23733572502076905,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 30,
+     "p": 7.242229282510028e-09
+    },
+    "vs_gpr_explore": {
+     "delta": -1.7783903383965207,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 130,
+     "p": 9.28957735533687e-15
+    },
+    "vs_paper_explore": {
+     "delta": -0.5651862025088156,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 89,
+     "p": 0.03470018102636459
+    },
+    "vs_avg_confirm": {
+     "delta": -0.20309325977521211,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 116,
+     "p": 2.1718763085672408e-08
+    },
+    "vs_sel_confirm": {
+     "delta": -0.9873578922359659,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 141,
+     "p": 3.7445186162694324e-15
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.169242127890668,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 33,
+     "p": 2.3066530665259483e-06
+    },
+    "vs_gpr_confirm": {
+     "delta": -1.6192680427347887,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 128,
+     "p": 2.1267145248774715e-14
+    },
+    "vs_paper_confirm": {
+     "delta": -0.43398299579036426,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 84,
+     "p": 0.11880880743034193
+    }
+   },
+   "D3m et+gprM+mlp3 · 공통": {
+    "explore": 3.9350036037196943,
+    "confirm": 4.0067488473788515,
+    "n_models": 3,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.1583871365884278,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 87,
+     "p": 0.008825235143729368
+    },
+    "vs_sel_explore": {
+     "delta": -0.6551278768101753,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 137,
+     "p": 4.209335422224335e-13
+    },
+    "vs_best_single_explore": {
+     "delta": 0.18242960211172687,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 30,
+     "p": 4.519248736779298e-08
+    },
+    "vs_gpr_explore": {
+     "delta": -1.8332964613055627,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 131,
+     "p": 7.349260437890533e-16
+    },
+    "vs_paper_explore": {
+     "delta": -0.6200923254178579,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 89,
+     "p": 0.03196693213268252
+    },
+    "vs_avg_confirm": {
+     "delta": -0.15905884331796977,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 98,
+     "p": 0.00014719380804183396
+    },
+    "vs_sel_confirm": {
+     "delta": -0.7040882401443282,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 139,
+     "p": 2.450939199254075e-13
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.11047216677789447,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 37,
+     "p": 8.577940231716087e-06
+    },
+    "vs_gpr_confirm": {
+     "delta": -1.6780380038475624,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 131,
+     "p": 3.692954995527203e-15
+    },
+    "vs_paper_confirm": {
+     "delta": -0.49275295690313775,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 77,
+     "p": 0.0923656530913866
+    }
+   },
+   "E  et+gpr+gprM+mlp3 · 공통": {
+    "explore": 3.9399060317923427,
+    "confirm": 4.00918784410935,
+    "n_models": 4,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.46410428635951384,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 110,
+     "p": 8.935589973408175e-07
+    },
+    "vs_sel_explore": {
+     "delta": -0.6502254487375253,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 137,
+     "p": 3.798824817651692e-13
+    },
+    "vs_best_single_explore": {
+     "delta": 0.18733203018437689,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 30,
+     "p": 4.345529614067729e-08
+    },
+    "vs_gpr_explore": {
+     "delta": -1.8283940332329127,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 132,
+     "p": 6.844987894776499e-16
+    },
+    "vs_paper_explore": {
+     "delta": -0.6151898973452078,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 89,
+     "p": 0.03683971236135968
+    },
+    "vs_avg_confirm": {
+     "delta": -0.41921023642502975,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 117,
+     "p": 5.387909554896647e-08
+    },
+    "vs_sel_confirm": {
+     "delta": -0.7016492434138295,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 139,
+     "p": 2.3575910497171084e-13
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.11291116350839307,
+     "wins": 2,
+     "n_seeds": 10,
+     "cfg_better": 37,
+     "p": 8.304819526903226e-06
+    },
+    "vs_gpr_confirm": {
+     "delta": -1.6755990071170637,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 131,
+     "p": 3.591916140611972e-15
+    },
+    "vs_paper_confirm": {
+     "delta": -0.4903139601726392,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 77,
+     "p": 0.09371767246005429
+    }
+   },
+   "F  gpr+mlp3 · 공통": {
+    "explore": 4.6116050971727445,
+    "confirm": 4.701781759070572,
+    "n_models": 2,
+    "mode": "gw_l1",
+    "vs_avg_explore": {
+     "delta": -0.26903853494973823,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 84,
+     "p": 0.009864049126811774
+    },
+    "vs_sel_explore": {
+     "delta": 0.01707877979198642,
+     "wins": 3,
+     "n_seeds": 10,
+     "cfg_better": 80,
+     "p": 0.5120578219733007
+    },
+    "vs_best_single_explore": {
+     "delta": 0.859031095564778,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 25,
+     "p": 4.37724325404503e-11
+    },
+    "vs_gpr_explore": {
+     "delta": -1.1566949678525116,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 113,
+     "p": 4.996705087141365e-10
+    },
+    "vs_paper_explore": {
+     "delta": 0.056509168035193194,
+     "wins": 5,
+     "n_seeds": 10,
+     "cfg_better": 58,
+     "p": 0.004596724048203748
+    },
+    "vs_avg_confirm": {
+     "delta": -0.17525612786196768,
+     "wins": 9,
+     "n_seeds": 10,
+     "cfg_better": 78,
+     "p": 0.14501449646869294
+    },
+    "vs_sel_confirm": {
+     "delta": 0.02266588176287927,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 82,
+     "p": 0.24432165528988625
+    },
+    "vs_best_single_confirm": {
+     "delta": 0.8055050784696146,
+     "wins": 0,
+     "n_seeds": 10,
+     "cfg_better": 27,
+     "p": 2.2358453833467602e-10
+    },
+    "vs_gpr_confirm": {
+     "delta": -0.9830050921558424,
+     "wins": 10,
+     "n_seeds": 10,
+     "cfg_better": 105,
+     "p": 4.097031034854771e-08
+    },
+    "vs_paper_confirm": {
+     "delta": 0.2022799547885822,
+     "wins": 1,
+     "n_seeds": 10,
+     "cfg_better": 48,
+     "p": 2.1156365480878772e-05
+    }
+   }
+  },
+  "paper": [
+   4.5550959291375515,
+   4.499501804281989
+  ],
+  "best_single_explore": "et"
+ },
+ "_rule": {
+  "within_0.1_of_best_on_all_targets": [],
+  "chosen": null
+ }
+}

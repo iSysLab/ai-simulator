@@ -38,6 +38,13 @@ python paper/smj/analyze_smj_results.py   # reads preds_*.npz only → paper/smj
 python paper/smj/measure_overhead.py [--repeats 5]   # training/prediction cost of one XGB vs. the platform-wise ensemble → paper/smj/results/smj_overhead.json (timings vary per run)
 python paper/smj/analyze_review_response.py   # reads preds_*.npz + smj_results.json → paper/smj/results/smj_review_analysis.json (error correlation, proposed vs. simple average, oracle weights; deterministic)
 
+# Follow-up study, NOT in the manuscript (smj-gpr branch): heterogeneous base models (ExtraTrees, GPR, MLP)
+python paper/smj/run_diverse_pool.py --seeds 10 --jobs 8   # 11 candidate learners → paper/smj/results/pool_*.npz, pool_lofo_*.npz (--learners/--seed-start/--tag produced poolx_*, poolet_*, poolconfirm_*)
+python paper/smj/analyze_diverse_pool.py   # → smj_pool_analysis.json (analyze_pool_extra.py, analyze_pool_l1.py, select_final_config.py read the same saved predictions)
+python paper/smj/run_final_checks.py [--seeds 5 --only rawfeat,curve,lopo,mlpinit,gprstd]   # → final_*_*.npz, read by analyze_final_method.py → smj_final_method.json
+python paper/smj/run_smj_final.py [--seeds 20 --only cv,lofo,lopo,curve,cond]   # ExtraTrees + GPR + MLP → smjfinal_*_*.npz (~25 min on 8 cores)
+python paper/smj/analyze_smj_final.py   # → smj_final_analysis.json; in these scripts "제안"/`new` = ExtraTrees+GPR+MLP, "원고의 제안"/`old` = the manuscript's XGB/GB/RF ensemble
+
 # Predictor CLI (default --estimator log = log-target XGBoost; --estimator xgb = the paper's log1p XGBoost)
 python predict_v4.py --train       # → results/trained_models_v4/bundle_v4.pkl (gitignored)
 python predict_v4.py --onnx model.onnx --backend MPS --dataset mnist   # backends: "Desktop CPU", CUDA, "Mac CPU", MPS
