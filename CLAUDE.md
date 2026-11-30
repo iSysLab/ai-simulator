@@ -35,6 +35,8 @@ python make_tables_v4l.py          # → paper/v4l_tables.md
 # Extended-manuscript ensemble study (XGB/GB/RF combiners, log target, 10 seeds; deterministic)
 python paper/smj/run_smj_experiments.py [--seeds N --targets avg_train,avg_infer,peak_mem]   # → paper/smj/results/smj_results.json + preds_*.npz
 python paper/smj/analyze_smj_results.py   # reads preds_*.npz only → paper/smj/results/smj_analysis.json (time-range segments, per-platform pairs)
+python paper/smj/measure_overhead.py [--repeats 5]   # training/prediction cost of one XGB vs. the platform-wise ensemble → paper/smj/results/smj_overhead.json (timings vary per run)
+python paper/smj/analyze_review_response.py   # reads preds_*.npz + smj_results.json → paper/smj/results/smj_review_analysis.json (error correlation, proposed vs. simple average, oracle weights; deterministic)
 
 # Predictor CLI (default --estimator log = log-target XGBoost; --estimator xgb = the paper's log1p XGBoost)
 python predict_v4.py --train       # → results/trained_models_v4/bundle_v4.pkl (gitignored)

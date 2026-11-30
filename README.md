@@ -91,8 +91,12 @@ KIISE 원고에서 시작해 RACS 2026 제출(7월), 심사 대응과 camera-rea
 - 가장 정확한 단일 모델은 플랫폼과 예측 대상마다 달랐습니다(학습 시간: CUDA·MPS는 RF, x86 CPU는 GB, ARM CPU는 XGB).
 - 플랫폼별 가중 결합의 MAPE는 학습 15.76%, 추론 16.20%, 메모리 4.56%로 최고 단일 모델(16.99%, 17.19%, 4.61%)보다 낮았습니다. 하지만 시간 예측은 단순 평균(15.75%, 15.86%)과 비슷했고, 플랫폼별 가중치가 공통 가중치보다 나았던 경우는 대부분 학습 시간의 MPS(−0.94%p)였습니다.
 - 실행 시간 구간별로 보면 log1p XGB의 추론 오차는 10 ms 미만에서 119.0%, 10 ms 이상에서 21.7%였고, 플랫폼별 가중 결합은 16.9%, 16.0%였습니다.
+- 예측기 자체의 계산 비용도 쟀습니다(Apple M4, 모델당 스레드 1개, 추론 시간 예측기 기준). 632셀 전체로 격자 탐색을 포함해 한 번 학습하는 데 XGB 하나는 1.6초, 플랫폼별 가중 결합은 19.4초가 걸렸고, 구성 1개의 예측은 0.09 ms와 4.02 ms였습니다.
+- 예측 대상과 플랫폼의 10개 조합 중 플랫폼별 가중 결합이 그 조합의 최고 단일 모델보다 낮지 않았던 3개는 모두 MPS였습니다. 세 기반 모델의 로그 예측 오차 사이의 평균 상관계수는 추론 시간에서 MPS 0.88(다른 플랫폼 0.66~0.80), 피크 메모리에서 MPS 0.82(CUDA 0.73)였고, 학습 시간은 플랫폼 간 차이가 작았습니다(0.79~0.84).
 
 → `paper/smj/run_smj_experiments.py`, `paper/smj/analyze_smj_results.py`. 결과는 `paper/smj/results/`의 `smj_results.json`, `smj_analysis.json`, `preds_*.npz`이고, 같은 환경에서 다시 돌리면 같은 값이 나옵니다.
+
+→ 계산 비용은 `paper/smj/measure_overhead.py`(`smj_overhead.json`, 시간을 재므로 실행마다 조금 달라집니다), 오차 상관은 `paper/smj/analyze_review_response.py`(`smj_review_analysis.json`)입니다. 뒤 파일에는 플랫폼별 가중 결합과 단순 평균의 구성 단위 비교, 사후 최적 가중치, 폴드별 가중치 변동도 들어 있습니다.
 
 ## 설치
 
@@ -131,6 +135,8 @@ python paper/build_pdf.py 50_draft_v4.md
 python paper/smj/run_smj_experiments.py
 python paper/smj/analyze_smj_results.py   # 구간별·플랫폼별 분석 → paper/smj/results/smj_analysis.json
 python paper/smj/make_fig_smj_scatter.py  # 실측 대 예측 산점도 → paper/smj/figures/
+python paper/smj/measure_overhead.py      # 예측기 학습·예측 비용 → paper/smj/results/smj_overhead.json
+python paper/smj/analyze_review_response.py   # 오차 상관 등 → paper/smj/results/smj_review_analysis.json
 ```
 
 다시 돌리면 논문 표와 값이 다를 수 있습니다.

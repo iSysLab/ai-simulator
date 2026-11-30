@@ -1,0 +1,180 @@
+{
+ "_meta": {
+  "machine": "arm64",
+  "processor": "arm",
+  "python": "3.13.5",
+  "threads_per_model": 1,
+  "repeats": 5,
+  "note": "전체 샘플로 한 번 학습할 때의 시간. 중첩 교차검증 평가 시간이 아님."
+ },
+ "avg_train": {
+  "n": 632,
+  "n_features": 120,
+  "best_params": {
+   "xgb": {
+    "max_depth": 3,
+    "n_estimators": 400
+   },
+   "gb": {
+    "max_depth": 6,
+    "n_estimators": 400
+   },
+   "rf": {
+    "max_depth": 12,
+    "n_estimators": 100
+   }
+  },
+  "train_single_search_s": 1.449756250003702,
+  "train_ensemble_search_s": 19.489332458004355,
+  "train_ratio_search": 13.443178781229319,
+  "train_single_refit_s": 0.06862550000369083,
+  "train_three_refit_s": 1.361198583006626,
+  "train_ratio_refit": 19.83517180834264,
+  "weights_fit_ms": 0.7940415016491897,
+  "predict_single_row_ms": 0.06066699279472232,
+  "predict_ensemble_row_ms": 2.1366875007515773,
+  "predict_per_base_row_ms": {
+   "xgb": 0.06018749991199002,
+   "gb": 0.09545800276100636,
+   "rf": 1.912916501169093
+  },
+  "predict_single_all_ms": 0.8040419925237074,
+  "predict_ensemble_all_ms": 9.30918799713254,
+  "raw": {
+   "train_single_search_s": [
+    1.453056165992166,
+    1.4462040000071283,
+    1.4452275829971768,
+    1.450655041000573,
+    1.449756250003702
+   ],
+   "train_ensemble_search_s": [
+    19.515355790994363,
+    19.489332458004355,
+    19.45697320801264,
+    19.449678915989352,
+    19.546513500012225
+   ]
+  },
+  "measured_sum_s_by_platform": {
+   "CUDA": 780.80171,
+   "Desktop CPU": 9221.330620000002,
+   "MPS": 3040.08586,
+   "Mac CPU": 34326.300044999996
+  },
+  "measured_min_max_s": [
+   0.11462,
+   5289.47374
+  ]
+ },
+ "avg_infer": {
+  "n": 632,
+  "n_features": 120,
+  "best_params": {
+   "xgb": {
+    "max_depth": 6,
+    "n_estimators": 400
+   },
+   "gb": {
+    "max_depth": 3,
+    "n_estimators": 400
+   },
+   "rf": {
+    "max_depth": 12,
+    "n_estimators": 200
+   }
+  },
+  "train_single_search_s": 1.608107583000674,
+  "train_ensemble_search_s": 19.42769587499788,
+  "train_ratio_search": 12.08109213610352,
+  "train_single_refit_s": 0.20388454099884257,
+  "train_three_refit_s": 1.3386692919884808,
+  "train_ratio_refit": 6.565820465986581,
+  "weights_fit_ms": 0.8001669993973337,
+  "predict_single_row_ms": 0.08947950118454173,
+  "predict_ensemble_row_ms": 4.017729501356371,
+  "predict_per_base_row_ms": {
+   "xgb": 0.09110449900617823,
+   "gb": 0.08002050162758678,
+   "rf": 3.781791005167179
+  },
+  "predict_single_all_ms": 1.3431879997369833,
+  "predict_ensemble_all_ms": 13.513375008187722,
+  "raw": {
+   "train_single_search_s": [
+    1.6136514169920702,
+    1.608107583000674,
+    1.605290999999852,
+    1.6045913330017356,
+    1.608381666999776
+   ],
+   "train_ensemble_search_s": [
+    19.42769587499788,
+    19.436362042004475,
+    19.4261446249875,
+    19.451267750002444,
+    19.409192000006442
+   ]
+  },
+  "measured_sum_s_by_platform": {
+   "CUDA": 44.76167000000001,
+   "Desktop CPU": 572.7747500000002,
+   "MPS": 139.99855999999997,
+   "Mac CPU": 939.2190299999999
+  },
+  "measured_min_max_s": [
+   0.0015,
+   71.25313
+  ]
+ },
+ "peak_mem": {
+  "n": 316,
+  "n_features": 120,
+  "best_params": {
+   "xgb": {
+    "max_depth": 3,
+    "n_estimators": 400
+   },
+   "gb": {
+    "max_depth": 3,
+    "n_estimators": 400
+   },
+   "rf": {
+    "max_depth": null,
+    "n_estimators": 200
+   }
+  },
+  "train_single_search_s": 0.8361648330028402,
+  "train_ensemble_search_s": 11.240308374995948,
+  "train_ratio_search": 13.442694468062816,
+  "train_single_refit_s": 0.057434082991676405,
+  "train_three_refit_s": 0.7165242500050226,
+  "train_ratio_refit": 12.475593109214687,
+  "weights_fit_ms": 0.43189600546611473,
+  "predict_single_row_ms": 0.059250000049360096,
+  "predict_ensemble_row_ms": 3.98812499770429,
+  "predict_per_base_row_ms": {
+   "xgb": 0.059187994338572025,
+   "gb": 0.08324999362230301,
+   "rf": 3.8113749978947453
+  },
+  "predict_single_all_ms": 0.44035400060238317,
+  "predict_ensemble_all_ms": 7.893583504483104,
+  "raw": {
+   "train_single_search_s": [
+    0.8361648330028402,
+    0.8440188749955269,
+    0.8323771249997662,
+    0.8388426250021439,
+    0.8338684579939581
+   ],
+   "train_ensemble_search_s": [
+    11.227223958005197,
+    11.240308374995948,
+    11.236201125007938,
+    11.250812749989564,
+    11.25723991599807
+   ]
+  }
+ }
+}
